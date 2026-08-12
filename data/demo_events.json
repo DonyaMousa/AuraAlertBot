@@ -1,0 +1,17 @@
+[
+    {
+        "onset": 600,
+        "duration": 45,
+        "eventType": "sz_foc_a_m_clonic"
+    },
+    {
+        "onset": 3600,
+        "duration": 30,
+        "eventType": "sz_gen_m_tonicClonic"
+    },
+    {
+        "onset": 7200,
+        "duration": 50,
+        "eventType": "sz"
+    }
+]
